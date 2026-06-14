@@ -1,0 +1,28 @@
+
+=======================================================
+      NIDS SYSTEM FINAL PERFORMANCE REPORT
+=======================================================
+DATASET OVERVIEW:
+- Total Network Packets Processed: 806,756
+- Malicious Attacks Identified  : 137,391
+- Legitimate (Benign) Packets   : 669,365
+
+MODEL ARCHITECTURE:
+- Engine: LightGBM (Gradient Boosting)
+- Features Analyzed: 77 Network Parameters
+- Training Time: 38.21 seconds
+
+CORE PERFORMANCE:
+- Overall Accuracy: 86.82%
+- Scalability: System supports real-time inference via Scaler/Model pipeline.
+
+KEY SECURITY INSIGHTS (Top Features):
+         Feature   Importance
+        Protocol 308114.15069
+Fwd Pkt Len Mean  71505.21159
+ Bwd Pkt Len Std  67921.56925
+
+LIMITATIONS & FUTURE WORK:
+- Some rare classes (e.g., Infiltration) show high False Negative rates.
+- Suggestion: Implement SMOTE or synthetic data generation to boost rare class detection.
+=======================================================

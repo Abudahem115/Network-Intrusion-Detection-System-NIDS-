@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+venv*/
+ENV/
+env/
+
+# Datasets (large CSV files)
+CIC-IDS2018/
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter runtime files
+.ipynb_checkpoints/
+checkpoint/
+
+# IDE files
+.vscode/
+.idea/
+
+# Saved models at root (these are duplicates of model_output/)
+scaler.pkl
+label_encoder.pkl
+nids_model.pkl
+test_copy.py
